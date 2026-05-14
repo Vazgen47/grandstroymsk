@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Проекты | Grand Stroy MSK</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .projects{
+      padding:110px 8%;
+      position:relative;
+    }
+
+    .projects::before{
+      content:'';
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:#ffb40015;
+      filter:blur(130px);
+      top:-150px;
+      right:-150px;
+    }
+
+    /* TITLE */
+
+    .section-title{
+      text-align:center;
+      margin-bottom:70px;
+      position:relative;
+      z-index:2;
+    }
+
+    .section-title h1{
+      font-size:58px;
+      font-weight:800;
+      margin-bottom:18px;
+    }
+
+    .section-title h1 span{
+      color:#ffb400;
+    }
+
+    .section-title p{
+      color:#bdbdbd;
+      max-width:760px;
+      margin:auto;
+      line-height:1.8;
+      font-size:17px;
+    }
+
+    /* GRID */
+
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+      gap:32px;
+      position:relative;
+      z-index:2;
+    }
+
+    /* CARD */
+
+    .project-card{
+      background:#181818;
+      border-radius:24px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.06);
+      transition:0.4s;
+      position:relative;
+    }
+
+    .project-card:hover{
+      transform:translateY(-10px);
+      border-color:#ffb400;
+      box-shadow:0 25px 60px rgba(0,0,0,0.45);
+    }
+
+    /* IMAGE */
+
+    .project-image{
+      position:relative;
+      overflow:hidden;
+      height:260px;
+    }
+
+    .project-image img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:0.5s;
+    }
+
+    .project-card:hover .project-image img{
+      transform:scale(1.08);
+    }
+
+    .project-badge{
+      position:absolute;
+      top:20px;
+      left:20px;
+      background:#ffb400;
+      color:#111;
+      padding:10px 18px;
+      border-radius:40px;
+      font-size:13px;
+      font-weight:800;
+    }
+
+    /* CONTENT */
+
+    .project-content{
+      padding:32px;
+    }
+
+    .project-content h3{
+      font-size:28px;
+      margin-bottom:16px;
+      line-height:1.3;
+    }
+
+    .project-content p{
+      color:#cfcfcf;
+      line-height:1.8;
+      margin-bottom:25px;
+      font-size:15px;
+    }
+
+    /* INFO */
+
+    .project-info{
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+      margin-bottom:28px;
+    }
+
+    .info-box{
+      background:#101010;
+      border:1px solid rgba(255,255,255,0.05);
+      padding:12px 16px;
+      border-radius:12px;
+      font-size:14px;
+      color:#d8d8d8;
+    }
+
+    .info-box span{
+      color:#ffb400;
+      font-weight:700;
+    }
+
+    /* BUTTON */
+
+    .project-btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      text-decoration:none;
+      background:#ffb400;
+      color:#111;
+      padding:16px 28px;
+      border-radius:14px;
+      font-weight:800;
+      transition:0.3s;
+    }
+
+    .project-btn:hover{
+      transform:translateY(-4px);
+      background:white;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      .section-title h1{
+        font-size:42px;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .projects{
+        padding:80px 6%;
+      }
+
+      .section-title h1{
+        font-size:34px;
+      }
+
+      .project-content{
+        padding:25px;
+      }
+
+      .project-content h3{
+        font-size:24px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+  <header>
+
+    <div class="logo">
+     <img src="public/photo_2026-04-28_19-53-49.jpg" alt="">
+    </div>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="service.html">Услуги</a>
+      <a href="projects.html">Проекты</a>
+      <a href="reviews.html">Отзывы</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+
+    <a href="tel:+79360010030" class="header-btn">
+      Заказать звонок
+    </a>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </header>
+
+  <!-- MOBILE NAVIGATION -->
+
+  <div class="mobile-nav">
+    <a href="index.html">Главная</a>
+    <a href="service.html">Услуги</a>
+    <a href="projects.html">Проекты</a>
+    <a href="reviews.html">Отзывы</a>
+    <a href="contact.html">Контакты</a>
+    <a href="tel:+79360010030">📞 Позвонить</a>
+  </div>
+
+  <!-- FLOATING BUTTONS -->
+
+  <a href="https://wa.me/message/QR6JHSACRS55F1" target="_blank" class="whatsapp-float">
+    💬
+  </a>
+
+  <a href="tel:+79360010030" class="mobile-call-btn">
+    📞 Позвонить
+  </a>
+  <section class="projects">
+
+    <!-- TITLE -->
+
+    <div class="section-title reveal">
+
+      <h1>
+        Наши
+        <span>проекты</span>
+      </h1>
+
+      <p>
+        Реализованные проекты по асфальтированию,
+        благоустройству территорий и ремонту дорог
+        в Москве и Московской области.
+      </p>
+
+    </div>
+
+    <!-- PROJECTS GRID -->
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+            src="public/nkar7.jpg"
+            alt=""
+          >
+
+          <div class="project-badge">
+            Асфальтирование
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Асфальтирование парковки
+          </h3>
+
+          <p>
+            Выполнили укладку нового асфальтового
+            покрытия для крупной парковки торгового центра.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Площадь:
+              <span>3500 м²</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>7 дней</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+            src="public/nkar6.jpg"
+            alt=""
+          >
+
+          <div class="project-badge">
+            Ремонт дорог
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Ямочный ремонт дороги
+          </h3>
+
+          <p>
+            Качественный ремонт дорожного покрытия
+            с использованием современных технологий.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Объект:
+              <span>2 км</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>5 дней</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 3 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+            src="public/nkar5.jpg"
+            alt=""
+          >
+
+          <div class="project-badge">
+            Благоустройство
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Укладка тротуарной плитки
+          </h3>
+
+          <p>
+            Благоустройство территории жилого комплекса
+            с укладкой современной плитки.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Площадь:
+              <span>1200 м²</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>4 дня</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 4 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+            src="public/nkar8.jpg"
+            alt=""
+          >
+
+          <div class="project-badge">
+            Асфальтовая крошка
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Укладка асфальтовой крошки
+          </h3>
+
+          <p>
+            Подготовка и укладка асфальтовой крошки
+            для складской территории.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Площадь:
+              <span>1800 м²</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>3 дня</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 5 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+                src="public/nkar9.jpg"
+                alt="Установка бордюров"
+          >
+
+          <div class="project-badge">
+            Бордюры
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Установка бордюров
+          </h3>
+
+          <p>
+            Монтаж дорожных бордюров
+            для нового жилого комплекса.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Длина:
+              <span>950 м</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>6 дней</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT 6 -->
+
+      <div class="project-card reveal">
+
+        <div class="project-image">
+
+          <img
+            src="public/nkar10.jpg"
+            alt=""
+          >
+
+          <div class="project-badge">
+            Разметка
+          </div>
+
+        </div>
+
+        <div class="project-content">
+
+          <h3>
+            Дорожная разметка
+          </h3>
+
+          <p>
+            Выполнение современной дорожной разметки
+            для парковочных и дорожных зон.
+          </p>
+
+          <div class="project-info">
+
+            <div class="info-box">
+              Объект:
+              <span>2400 м²</span>
+            </div>
+
+            <div class="info-box">
+              Срок:
+              <span>2 дня</span>
+            </div>
+
+          </div>
+
+          <a href="contact.html" class="project-btn">
+            Подробнее →
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- LEFT -->
+
+    <div class="footer-box">
+
+      <img 
+        src="public/photo_2026-04-28_19-53-49.jpg" 
+        alt="Grand Stroy MSK"
+        class="footer-logo"
+      >
+
+      <p>
+        Профессиональное асфальтирование дорог,
+        парковок, дворов и промышленных территорий.
+        Качественно, быстро и по доступным ценам.
+      </p>
+
+    </div>
+
+    <!-- CENTER -->
+
+    <div class="footer-box">
+
+      <h3>Навигация</h3>
+
+      <a href="index.html">Главная</a>
+      <a href="service.html">Услуги</a>
+      <a href="projects.html">Проекты</a>
+      <a href="reviews.html">Отзывы</a>
+      <a href="contact.html">Контакты</a>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="footer-box">
+
+      <h3>Контакты</h3>
+
+      <a href="mailto:grand_stroy_msk@mail.ru">
+        📧 grand_stroy_msk@mail.ru
+      </a>
+
+      <a href="tel:+79360010030">
+        📞 +7 (936) 001-00-30
+      </a>
+
+      <a 
+        href="https://wa.me/message/QR6JHSACRS55F1" 
+        target="_blank"
+      >
+        💬 WhatsApp
+      </a>
+
+      <a 
+        href="https://max.ru/u/f9LHodD0cOIKby5bwMti5DYY1t63zwmOaeuQFlDINQnQbRs9pq7FjpoVvmU"
+        target="_blank"
+      >
+        🌐 Max
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Grand Stroy MSK. Все права защищены.
+    </p>
+
+    <div class="agency">
+
+      <span>Designed by</span>
+
+      <a 
+        href="https://www.instagram.com/mkheyan.agency/" 
+        target="_blank"
+      >
+        Mkheyan Agency
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>
